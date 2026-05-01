@@ -5,15 +5,12 @@
 
 General purpose, statically typed, programming language.
 
-Disclaimer: Not yet ready for use!
+Disclaimer: Compiler not yet ready for use, feel free to try the playground!
 
 [Read the docs](https://www.ruka-lang.org)
 
 ## Important Repositories
-- [Toolchain Manager](https://www.github.com/ruka-lang/rukaup)
-- [Main Repository](https://www.github.com/ruka-lang/ruka)
-- [Standard Library](https://www.github.com/ruka-lang/ruka-std)
-- [Language Server](https://www.github.com/ruka-lang/ruka-ls)
+- [Monorepo](https://www.github.com/ruka-lang/ruka)
 
 <!--
 
