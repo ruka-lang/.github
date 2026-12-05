@@ -2,12 +2,14 @@
 
 General purpose, statically typed, programming language.
 
-Disclaimer: Compiler not yet ready for use, feel free to try the playground!
+Disclaimer: Compiler not yet ready for use.
 
 [Read the docs](https://www.ruka-lang.org)
 
 ## Important Repositories
-- [Monorepo](https://www.github.com/ruka-lang/ruka)
+- [Toolchain](https://www.github.com/ruka-lang/ruka)
+- [Neovim Plugin](https://www.github.com/ruka-lang/ruka.nvim)
+- [Zed Extension](https://www.github.com/ruka-lang/zed-ruka)
 
 <!--
 
